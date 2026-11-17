@@ -545,7 +545,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4652658741139732327}
   - component: {fileID: 3951328621981632103}
-  - component: {fileID: 6952552671317148486}
+  - component: {fileID: 4223689385320557776}
   m_Layer: 0
   m_Name: Signal
   m_TagString: Untagged
@@ -598,8 +598,8 @@ MonoBehaviour:
   SelfActsAsDistant: 0
   PhysicalReserver: {fileID: 0}
   Animator: {fileID: 0}
---- !u!65 &6952552671317148486
-BoxCollider:
+--- !u!136 &4223689385320557776
+CapsuleCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -608,9 +608,10 @@ BoxCollider:
   m_Material: {fileID: 0}
   m_IsTrigger: 1
   m_Enabled: 1
-  serializedVersion: 2
-  m_Size: {x: 0.4311036, y: 0.9111583, z: 0.59706336}
-  m_Center: {x: -0.006224692, y: 0.44684505, z: 0.11059436}
+  m_Radius: 0.32773867
+  m_Height: 1.5797125
+  m_Direction: 1
+  m_Center: {x: -0.008322597, y: 0.28985626, z: 0.072550386}
 --- !u!1 &4155826779930742144
 GameObject:
   m_ObjectHideFlags: 0
