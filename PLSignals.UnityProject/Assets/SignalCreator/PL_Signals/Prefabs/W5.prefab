@@ -120,7 +120,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 7319899989785577321}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 885640444, guid: 5cdec1dc40dc231478e0fa2a8b97a5b2, type: 3}
+  m_Script: {fileID: 885640444, guid: bb1a5f68303321d469e93a9533036613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   OffsetFromController: -250
@@ -171,7 +171,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 7506386974853562739}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: -1270888380, guid: 5cdec1dc40dc231478e0fa2a8b97a5b2, type: 3}
+  m_Script: {fileID: -1270888380, guid: bb1a5f68303321d469e93a9533036613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   Aspects: []

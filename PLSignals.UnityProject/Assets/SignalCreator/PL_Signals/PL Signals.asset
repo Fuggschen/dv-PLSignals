@@ -9,13 +9,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: -416170577, guid: 5cdec1dc40dc231478e0fa2a8b97a5b2, type: 3}
+  m_Script: {fileID: -416170577, guid: bb1a5f68303321d469e93a9533036613, type: 3}
   m_Name: PL Signals
   m_EditorClassIdentifier: 
   ModId: PLSignals
   ModName: Polish Signal Pack
   Author: Fuggschen
-  Version: 1.0.4
+  Version: 1.0.5
   HomePage: https://www.nexusmods.com/derailvalley/mods/1702
   Repository: https://raw.githubusercontent.com/Fuggschen/DV-PLSignals/main/repository.json
   Signal: {fileID: 175587909857667712, guid: 4ff444ddf7affe74c945235341c8445f, type: 3}

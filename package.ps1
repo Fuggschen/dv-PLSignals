@@ -22,7 +22,7 @@ New-Item "$ZipOutDir" -ItemType Directory -Force
 Copy-Item -Force -Path $FilesToInclude -Destination "$ZipOutDir"
 
 # Extract signal_bundle from Unity zip
-$SourceZip = "PLSignals.UnityProject\Assets\PL_Signals\PLSignals.zip"
+$SourceZip = "PLSignals.UnityProject\Assets\SignalCreator\PL_Signals\PLSignals.zip"
 $BundleZipEntry = "PLSignals/signal_bundle"
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 $zip = [System.IO.Compression.ZipFile]::OpenRead($SourceZip)
