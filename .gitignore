@@ -399,3 +399,8 @@ FodyWeavers.xsd
 .nfs*
 PLSignals.UnityProject/Assets/SignalCreator/PL_Signals/PLSignals.zip.meta
 PLSignals.UnityProject/Assets/SignalCreator/PL_Signals/PLSignals.zip
+
+# Unity project: DV Signals DLLs and package manifest, ignored by the Visual Studio rules above
+!PLSignals.UnityProject/Assets/SignalCreator/bin/
+!PLSignals.UnityProject/Packages/*
+!PLSignals.UnityProject/Assets/SignalCreator/PL_Signals/Models/*.obj
