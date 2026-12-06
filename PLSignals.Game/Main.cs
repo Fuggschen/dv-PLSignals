@@ -44,6 +44,8 @@ public static class Main
 
 	private static void OnGUI(UnityModManager.ModEntry modEntry)
 	{
+		Settings.Local.Draw(modEntry);
+
 		// Disable settings when MP is running and not host (mirrors framework behavior).
 		UnityEngine.GUI.enabled = !Signals.Game.MultiplayerIntegration.IsMpRunning || Signals.Game.MultiplayerIntegration.IsHost;
 		Settings.Draw(modEntry);
@@ -53,7 +55,14 @@ public static class Main
 	private static void OnSaveGUI(UnityModManager.ModEntry modEntry)
 	{
 		// Clients hold the host's value while connected; don't persist it over their own.
-		if (Signals.Game.MultiplayerIntegration.IsMpRunning && !Signals.Game.MultiplayerIntegration.IsHost) return;
+		// Local-only settings are still saved, on top of the stored file.
+		if (Signals.Game.MultiplayerIntegration.IsMpRunning && !Signals.Game.MultiplayerIntegration.IsHost)
+		{
+			var stored = UnityModManager.ModSettings.Load<PLSignalsSettings>(modEntry);
+			stored.Local = Settings.Local;
+			stored.Save(modEntry);
+			return;
+		}
 
 		Settings.Save(modEntry);
 		PLMPUtil.BroadcastSettings(Settings.AlignSwitchesOnReserve);
